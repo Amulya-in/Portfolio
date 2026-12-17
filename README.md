@@ -40,13 +40,14 @@ Coding Profiles
 
 - LinkedIn: 
 - LeetCode: 
-- GeeksforGeeks: 
+- GeeksforGeeks: https://www.geeksforgeeks.org/profile/itsamubnfc
 - HackerRank: 
 
 Contact
 
 - Email: itsamulya04@gmail.com
-- LinkedIn: 
+- LinkedIn:  https://www.linkedin.com/in/amulya-donkana-583782395?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- 
 
 ## Resume
 
