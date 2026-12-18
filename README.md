@@ -1,55 +1,35 @@
- Hi, I'm D. Amulya Goud 👋
+👋 Hi, I'm Amulya!
 
-B.Tech student in Artificial Intelligence & Data Science**, learning to build things with code and data.
+B.Tech Student | Artificial Intelligence & Data Science
 
-About Me
+Welcome to my GitHub repository!
 
-I'm a second-year B.Tech student at St. Mary's College. I enjoy turning ideas into visual, useful things: websites, designs, presentations, and finding patterns in data. I'm building my programming foundation step by step, and this repository is where my journey is documented.
+I'm an undergraduate student pursuing B.Tech in Artificial Intelligence and Data Science, interested in technology, programming, and developing innovative solutions.
 
- Education
+👩‍💻 About Me
 
-| Degree | College | Year |
+- 🎓 Currently pursuing B.Tech – 2nd Year.
+- 🤖 Interested in Artificial Intelligence, Machine Learning and Data Science.
+- 🌱 Continuously learning and improving my technical skills.
+- 🚀 Passionate about building projects and exploring new technologies.
 
-| B.Tech, Artificial Intelligence & Data Science | St. Mary's College | 2025 to 2029 (currently 2-2, 2nd year) |
+🛠️ Technologies & Tools
 
-Skills
+- Python
+- HTML
+- CSS
+- Git & GitHub
+- Visual Studio Code
 
-| Programming | C (learning), Python (basics) |
-| Web | HTML, CSS (basics) |
-| Database | SQL, DBMS concepts |
-| Tools | GitHub, Lovable (AI web app builder) |
-| Other | PowerPoint presentations, UI/visual design |
+🔗 Connect With Me
 
- Projects
+- GitHub: "Amulya-in" (https://github.com/Amulya-in)
+- LinkedIn: "Amulya Donkana" (https://www.linkedin.com/in/amulya-donkana-583782395/)
+- Portfolio: "View My Portfolio" (https://github.com/Amulya-in/Portfolio)
 
-Verifact (TruthLens AI): News Fact-Check Web App
+---
 
-An app that takes a news headline and shows the full picture in one place: who, what, where and how, a timeline, people involved, court stages and how the case ended.
+⭐ Thanks for visiting my repository!
 
-Idea and design:Me
-Built with:Lovable
-Live link:https://truth-dna-story-check.lovable.app
-
-Goals
-
-- Build strong fundamentals in programming, DSA and databases
-- Prepare for GATE
-- Land a paid internship and grow into a full-stack and data-focused developer
-
-Coding Profiles
-
-- LinkedIn: 
-- LeetCode: 
-- GeeksforGeeks: https://www.geeksforgeeks.org/profile/itsamubnfc
-- HackerRank: 
-
-Contact
-
-- Email: itsamulya04@gmail.com
-- LinkedIn:  https://www.linkedin.com/in/amulya-donkana-583782395?utm_source=share_via&utm_content=profile&utm_medium=member_android
-- 
-
-## Resume
-
-An HTML and CSS version of my resume will be added to this repository soon.
+Learning, building and growing every day. 🚀
 
